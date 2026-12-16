@@ -1,0 +1,16 @@
+{
+  "name": "Metalurgica Andina (IIN 2002)",
+  "dataColors": [
+    "#2D6A4F",
+    "#D64545",
+    "#E8A33D",
+    "#9CA3AF",
+    "#1B4332",
+    "#40916C",
+    "#95D5B2",
+    "#74C69D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F1F1F",
+  "tableAccent": "#1B4332"
+}
